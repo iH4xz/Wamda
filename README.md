@@ -21,7 +21,7 @@ Wamda Bot offers an extensive suite of features categorized into media downloadi
 ### 1. 📥 Universal Media Downloader
 Wamda is equipped with a powerful asynchronous download engine that handles direct and streaming media:
 *   **Social Platforms**: Instant downloading from TikTok, YouTube (videos, playlists, audio extraction), and Spotify (tracks, albums, playlists).
-*   **Universal Downloader**: Gold and VIP users can download *any* content type from *any* valid URL. Supported formats include PDFs, documents (Word, Excel, PowerPoint), audio, videos, images, archives (ZIP, RAR, 7z), and application packages (APKs).
+*   **Universal Downloader**: VIP users can download *any* content type from *any* valid URL. Supported formats include PDFs, documents (Word, Excel, PowerPoint), audio, videos, images, archives (ZIP, RAR, 7z), and application packages (APKs).
 *   **Trigger Keywords**: Downloads are initiated automatically when a message contains a URL and specific triggers (e.g., `تحميل`, `تنزيل`, `حفظ`, `صوت`, `pdf`).
 
 ### 2. 🎭 Comedy AI Servant Chat
